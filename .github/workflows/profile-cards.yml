@@ -55,7 +55,8 @@ jobs:
           card: pin
           options: username=${{ github.repository_owner }}&repo=devdock&hide_border=true&theme=tokyonight&show_owner=false
           path: profile/pin-devdock-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # The built-in token can't read other repos, so the pin uses the METRICS_TOKEN PAT
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: DevDock pin (light)
         uses: stats-organization/github-readme-stats-action@v2
@@ -63,7 +64,8 @@ jobs:
           card: pin
           options: username=${{ github.repository_owner }}&repo=devdock&hide_border=true&theme=default&show_owner=false
           path: profile/pin-devdock-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # The built-in token can't read other repos, so the pin uses the METRICS_TOKEN PAT
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
         run: |
