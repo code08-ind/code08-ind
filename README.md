@@ -151,15 +151,6 @@ const aryan = {
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/code08-ind/devdock">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-devdock-dark.svg" />
-      <img src="./profile/pin-devdock-light.svg" alt="DevDock repository" />
-    </picture>
-  </a>
-</p>
-
 
 ### 🧩 Chrome extensions — the DevLens suite & more
 
