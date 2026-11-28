@@ -1,0 +1,20 @@
+name: Latest Medium posts
+
+on:
+  schedule:
+    - cron: "23 1 * * *" # daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://medium.com/feed/@gargaryan82000"
+          max_post_count: 5
+          commit_message: "chore: update latest blog posts"
