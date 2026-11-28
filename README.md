@@ -151,6 +151,7 @@ const aryan = {
   </tr>
 </table>
 
+<!-- DEVDOCK-PIN: re-enable after METRICS_TOKEN is added
 <p align="center">
   <a href="https://github.com/code08-ind/devdock">
     <picture>
@@ -159,6 +160,8 @@ const aryan = {
     </picture>
   </a>
 </p>
+
+-->
 
 ### 🧩 Chrome extensions — the DevLens suite & more
 
