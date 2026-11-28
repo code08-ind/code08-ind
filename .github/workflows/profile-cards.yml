@@ -32,21 +32,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       # ---------- Top languages (dark + light) ----------
-      - name: Top languages (dark)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&hide=html,css,scss
-          path: profile/top-langs-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Top languages (light)
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&theme=default&hide=html,css,scss
-          path: profile/top-langs-light.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      # Custom script: counts ALL public non-fork repos (hosted cards stop at the first 100).
+      - name: Top languages (all repos)
+        continue-on-error: true
+        run: node scripts/top-langs.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          HIDE: HTML,CSS,SCSS
+          LANGS_COUNT: "8"
 
       # ---------- DevDock repo pin (dark + light) ----------
       - name: DevDock pin (dark)
