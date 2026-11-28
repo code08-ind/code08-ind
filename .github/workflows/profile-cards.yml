@@ -39,7 +39,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
-          HIDE: HTML,CSS,SCSS,Jupyter Notebook
+          HIDE: Jupyter Notebook
           LANGS_COUNT: "8"
 
       # ---------- DevDock repo pin (dark + light) ----------
