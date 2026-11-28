@@ -228,10 +228,12 @@ const aryan = {
   </picture>
 </p>
 
+<!-- METRICS: re-enable after METRICS_TOKEN secret is added
 <p align="center">
   <img src="./profile/metrics.isocalendar.svg" alt="Contribution calendar (isometric, full year)" />
   <img src="./profile/metrics.languages.svg" alt="Languages breakdown" />
 </p>
+-->
 
 <p align="center">
   <picture>
