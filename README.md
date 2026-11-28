@@ -113,10 +113,9 @@ const aryan = {
       </ul>
       <p>
         <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-111827?style=flat-square&logo=apple&logoColor=white" />
-        <img src="https://img.shields.io/badge/Open%20source-MIT-22C55E?style=flat-square" />
         <img src="https://img.shields.io/badge/Free-no%20account-3B82F6?style=flat-square" />
       </p>
-      <p><a href="https://devdock.aryangarg.com/downloads">Download</a> · <a href="https://github.com/code08-ind/devdock">Source</a></p>
+      <p><a href="https://devdock.aryangarg.com/downloads">Download</a></p>
     </td>
     <td width="33%" valign="top">
       <h3>🍂 <a href="https://decay.aryangarg.com">Decay</a></h3>
@@ -150,15 +149,6 @@ const aryan = {
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/code08-ind/devdock">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-devdock-dark.svg" />
-      <img src="./profile/pin-devdock-light.svg" alt="DevDock repository" />
-    </picture>
-  </a>
-</p>
 
 ### 🧩 Chrome extensions — the DevLens suite & more
 
