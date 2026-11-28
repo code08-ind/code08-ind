@@ -1,166 +1,202 @@
-<h1 align="center">Hi Everyone 👋, Myself Aryan Garg! </h1>
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:3b82f6,100:8b5cf6&height=200&section=header&text=Aryan%20Garg&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20products%20that%20ship.%20Frontend-heavy%2C%20full-stack%20at%20heart.&descSize=16&descAlignY=58" alt="Aryan Garg banner" width="100%" />
+</p>
 
-[![Header](https://github.com/code08-ind/Header/blob/main/I%20AM%20ARYAN%20GARG.png "Aryan Garg")](https://code08-ind.github.io/Portfolio_08/)
+<p align="center">
+  <a href="https://aryangarg.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer+%40+Deloitte+Consulting+USI;Indie+SaaS+builder+%E2%80%94+Feedforward+%C2%B7+TableSense+%C2%B7+GatherGo;Maker+of+the+DevLens+Chrome+extension+suite;Writing+about+React%2C+Node.js+%26+AI+on+Medium" alt="Typing intro" />
+  </a>
+</p>
 
-<h2 align="center">Looking To Try New Technologies !!!.</h2>
+<p align="center">
+  <a href="https://aryangarg.com"><img src="https://img.shields.io/badge/Portfolio-aryangarg.com-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aryan-garg-661552198/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://gargaryan82000.medium.com/"><img src="https://img.shields.io/badge/Medium-Read-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://twitter.com/AryanGa66087243"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:workwitharyangarg@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<img width="40%" align="right"  src="https://github.com/code08-ind/Octocat/blob/main/183-1838256_ionicabizau-img-to-svg-github-octocat.png" >
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=code08-ind&label=Profile%20views&color=3b82f6&style=flat-square" alt="Profile views" />
+</p>
 
-My Name Is **Aryan Garg** And I'm A Full Stack Web Developer And Software Developer Enthusiast. I Hail From Patiala, Punjab, India. I'm Currently A Fourth Year Student At **Dr. B.R. Ambedkar National Institute Of Technology, Jalandhar, Punjab** Pursuing B.E/B.Tech In **Information Technology(IT)**. ⚡
+---
 
-<h3 align="center"> Full Stack Developer | Technical Content Writer </h3>
+## 👋 About me
 
-<br/>
+```ts
+const aryan = {
+  role:      "Software Engineer 1 — Full-Stack (frontend-heavy) @ Deloitte Consulting USI",
+  location:  "Patiala, Punjab, India 🇮🇳",
+  education: "B.Tech IT — Dr. B.R. Ambedkar NIT Jalandhar (2019–2023)",
+  strongest: ["React", "Next.js", "TypeScript", "Design systems", "Web performance"],
+  backend:   ["Node.js", "Express", "PostgreSQL", "MongoDB", "Redis", "real-time APIs"],
+  exploring: ["Agentic AI workflows", "LLM-powered UX", "Offline-first PWAs"],
+  writing:   "Tech blogs on Medium — Let's Code Future, Stackademic, Design Bootcamp",
+  askMeAbout:["Frontend architecture", "Shipping SaaS solo", "Chrome extensions (MV3)"],
+};
+```
 
-<h2 align="center">Get Connected With Me On Various Platforms</h2>
+- 🏢 At **Deloitte**, I own frontend modules for enterprise apps, contribute to a shared component library, build Node/Express APIs, and prototype **GenAI features** (LLM search, summarization, agentic workflows) with OpenAI & Anthropic APIs.
+- 🚀 Outside work, I build and ship **my own products**: three SaaS platforms and a growing suite of Chrome extensions.
+- 🌱 Previously: Gold Microsoft Learn Student Ambassador · Hack Club NITJ Lead · GDSC NITJ · Postman Student Leader.
 
-<div align="center">
-<a  href="https://www.facebook.com/aryan.garg.9022662/" target="_blank"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-informational?style=for-the-badge&logo=facebook&logoColor=white&color=3b5998" /></a>
-<a  href="https://gargaryan82000.medium.com/" target="_blank"><img alt="Medium" src="https://img.shields.io/badge/Medium-informational?style=for-the-badge&logo=medium&logoColor=white&color=success" /></a>
-<a  href="https://www.linkedin.com/in/aryan-garg-661552198/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-informational?style=for-the-badge&logo=linkedin&logoColor=white&color=0077b5" /></a>
-<a href="https://www.npmjs.com/~aryangarg" target="_blank"><img alt="NPM" src="https://img.shields.io/badge/npm-informational?style=for-the-badge&logo=npm&logoColor=white&color=CB3837" /></a>
-<a href="https://www.instagram.com/aryan_garg_08/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-informational?style=for-the-badge&logo=instagram&logoColor=white&color=8a3ab9" />
-<a href="https://twitter.com/AryanGa66087243"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-informational?style=for-the-badge&logo=twitter&logoColor=white&color=1DA1F2" />
-<a  href="mailto:gargaryan82000@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-informational?style=for-the-badge&logo=gmail&logoColor=white&color=D44638"></a>
-<a  href="https://t.me/AryanGarg08"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-informational?style=for-the-badge&logo=telegram&logoColor=white&color=0088CC">
-<a  href="https://stackoverflow.com/users/14839431/aryan-garg?tab=profile"><img alt="Stack Overflow" src="https://img.shields.io/badge/StackOverflow-informational?style=for-the-badge&logo=stack-overflow&logoColor=white&color=f48024">
-<a  href="https://code08-ind.github.io/Aryan-Garg/"><img alt="Portfolio Website" src="https://img.shields.io/badge/AryanGarg-informational?style=for-the-badge&logo=google-chrome&logoColor=white&color=4885ed">
-</a>
-</div>
+---
 
-<br/>
-<h2 align="center">:writing_hand: More About Me</h2>
-
-
-Apart From Writing Code In Programming Language **JavaScript** And **C++**, I Like To Work In **MERN Stack Of Web Development**. I Am **Microsoft Learn Student Ambassador** And A Member Of **DSC NITJ**. I Am Open For Any Discussions And Making New Projects. I Have Also Contributed To NPM By Contributing Public 5 NPM Packages On It And In Open Source Contribution.
-
-![](https://img.shields.io/badge/Focus_On-Full_Stack_Developement-informational?style=flat-square&logoColor=white&color=informational)
-![](https://img.shields.io/badge/Hails_From-Patiala-informational?style=flat-square&logoColor=white&color=success)
-![](https://komarev.com/ghpvc/?username=code08-ind&color=orange&style=flat-square)
-
-- 🔭 I’m currently working on BackEnd Web Development.
-- 🌱 I’m currently Into MERN Stack And DSA.
-- 👯 I’m looking to collaborate on Web Development Projects.
-- 🤔 I’m looking for help with Any Web Dev Projects In FrontEnd And BackEnd Both.
-- 💬 Ask me about Web Development And Programming.
-- :briefcase: You Can View My Portfolio At : **https://code08-ind.github.io/Aryan-Garg/**
-- 🤔 Pronouns : He, Him, His
-
-
-<h2 align="center">:hammer_and_wrench: Technologies And Tools Used</h2>
-
-![GIT](https://img.icons8.com/color/48/000000/git.png "GIT") 
-![HTML](https://img.icons8.com/color/48/000000/html-5.png "HTML") 
-![CSS](https://img.icons8.com/color/48/000000/css3.png "CSS") 
-![JAVASCRIPT](https://img.icons8.com/color/48/000000/javascript.png "JAVASCRIPT") 
-![DART](https://img.icons8.com/color/48/000000/dart.png "DART") 
-![FLUTTER](https://img.icons8.com/color/48/000000/flutter.png "FLUTTER") 
-![REACT JS](https://img.icons8.com/color/48/000000/react-native.png "REACT JS") 
-![BOOTSTRAP](https://img.icons8.com/color/48/000000/bootstrap.png "BOOTSTRAP") 
-![C++](https://img.icons8.com/color/48/000000/c-plus-plus-logo.png "C++") 
-![SASS](https://img.icons8.com/color/48/000000/sass.png "SASS") 
-![NPM](https://img.icons8.com/color/48/000000/npm.png "NPM") 
-![LINUX](https://img.icons8.com/color/48/000000/linux.png "LINUX") 
-![Material UI](https://img.icons8.com/color/48/000000/material-ui.png "Material UI") 
-![OPEN CV](https://img.icons8.com/color/48/000000/opencv.png "OPEN CV") 
-![REDUX](https://img.icons8.com/color/48/000000/redux.png "REDUX") 
-![INTELLI J IDEA](https://img.icons8.com/color/48/000000/intellij-idea.png "INTELLI J IDEA") 
-<br>
-![FIGMA](https://img.icons8.com/color/48/000000/figma.png "FIGMA") 
-![GOOGLE CLOUD](https://img.icons8.com/color/48/000000/google-cloud.png "GOOGLE CLOUD") 
-![BLOCKCHAIN](https://img.icons8.com/color/48/000000/blockchain-new-logo.png "BLOCKCHAIN")
-![MYSQL](https://img.icons8.com/color/48/000000/mysql-logo.png "MYSQL") 
-![MONGO DB](https://img.icons8.com/color/48/000000/mongodb.png "MONGO DB") 
-![C](https://img.icons8.com/color/48/000000/c-programming.png "C") 
-![NODE JS](https://img.icons8.com/color/48/000000/nodejs.png "NODE JS") 
-![FIREBASE](https://img.icons8.com/color/48/000000/firebase.png "FIREBASE") 
-![APOLLO](https://img.icons8.com/color/48/000000/apollo.png "APOLLO")
-![JAVA](https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png "JAVA") 
-![JAVA-WEB-TOKEN](https://img.icons8.com/color/48/000000/java-web-token.png "JAVA-WEB-TOKEN")
-![MICROSOFT AZURE](https://img.icons8.com/color/48/000000/azure-1.png "MICROSOFT AZURE") 
-![GRAPH QL](https://img.icons8.com/color/48/000000/graphql.png "GRAPH QL") 
-![VSCODE](https://img.icons8.com/color/48/000000/visual-studio-code-2019.png "VSCODE") 
-![HEROKU](https://img.icons8.com/color/48/000000/heroku.png "HEROKU")
-![DOCKER](https://img.icons8.com/color/48/000000/docker.png "DOCKER")
-<br>
-![NUMPY](https://img.icons8.com/color/48/null/numpy.png "NUMPY") 
-![KUBERNETES](https://img.icons8.com/color/48/000000/kubernetes.png "KUBERNETES")
-![SALESFORCE](https://img.icons8.com/color/48/000000/salesforce.png "SALESFORCE")
-![SUBLIME-TEXT](https://img.icons8.com/color/48/000000/sublime-text.png "SUBLIME-TEXT")
-![VIRTUAL-BOX](https://img.icons8.com/color/48/000000/virtualbox.png "VIRTUAL-BOX")
-![CAMTASIA-STUDIO](https://img.icons8.com/color/48/000000/camtasia-studio.png "CAMTASIA-STUDIO")
-![TENSORFLOW](https://img.icons8.com/color/48/000000/tensorflow.png "TENSORFLOW")
-![MICROSOFT-OFFICE](https://img.icons8.com/color/48/000000/microsoft-office-2019.png "MICROSOFT-OFFICE")
-![TYPESCRIPT](https://img.icons8.com/color/48/000000/typescript.png "TYPESCRIPT")
-![OBS-STUDIO](https://img.icons8.com/color/48/000000/obs-studio.png "OBS-STUDIO")
-![VUE-JS](https://img.icons8.com/color/48/000000/vue-js.png "VUE-JS")
-![CODEPEN](https://img.icons8.com/color/48/000000/codepen.png "CODEPEN")
-![ICONS8](https://img.icons8.com/color/48/000000/icons8-new-logo.png "ICONS8")
-![AWS](https://img.icons8.com/color/48/000000/amazon-web-services.png "AWS")
-![ONEDRIVE](https://img.icons8.com/color/48/000000/microsoft-onedrive-2019.png "ONEDRIVE")
-![GCP](https://img.icons8.com/color/48/000000/google-cloud-platform.png "GCP")
- 
-<h2 align="center">:chart_with_upwards_trend: My Other Stats</h2>
+## 🚀 Products I've built
 
 <table>
- <tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=code08-ind&include_all_commits=true&show_icons=true&theme=synthwave" alt="Aryan Garg" />
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=code08-ind&langs_count=10&layout=compact&theme=radical&card_width=445" alt="Aryan Garg" /></td>
- </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>💬 <a href="https://getfeedforward.com">Feedforward</a></h3>
+      <p>Embeddable customer-feedback platform (NPS / CSAT / text) with <b>AI insight extraction</b>.</p>
+      <ul>
+        <li>Sub-30 KB Preact widget in a closed Shadow DOM</li>
+        <li>Live dashboard over SSE · BullMQ AI pipelines</li>
+        <li>Anomaly detection · Stripe usage billing</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/-Preact-673AB8?style=flat-square&logo=preact&logoColor=white" />
+        <img src="https://img.shields.io/badge/-React%2019-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/-Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Groq-F55036?style=flat-square" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🍽️ <a href="https://table-sense.org">TableSense</a></h3>
+      <p>Visual floor-plan & <b>live-operations</b> platform for independent restaurants.</p>
+      <ul>
+        <li>Konva canvas editor for table layouts</li>
+        <li>Real-time multi-device sync via Socket.IO</li>
+        <li>Offline-first PWA · Web Push · turn-time analytics</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/-Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+        <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Workbox-FF6F00?style=flat-square" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎟️ <a href="https://www.gather-go.org">GatherGo</a></h3>
+      <p>Multi-vendor <b>event ticketing</b> platform for independent organizers.</p>
+      <ul>
+        <li>Stripe checkout with per-tier Redis locks (no overselling)</li>
+        <li>Signed JWT QR tickets + check-in PWA</li>
+        <li>Plan-gated AI insights · live analytics</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+        <img src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" />
+      </p>
+    </td>
+  </tr>
 </table>
 
-<div align="center">
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=code08-ind&theme=algolia" alt="Aryan Garg" /></p>
- </div>
- 
-<h2 align="center">:bar_chart: Projects</h2>
+### 🧩 Chrome extensions — the DevLens suite & more
 
+| Extension | What it does | Get it |
+|---|---|---|
+| 🔍 **DevLens DevFlow** | Network inspector + user-flow recorder → bug reports, Playwright tests or AI context | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-devflow/okipdmapncalddmepflgifhajpbhbfhh) |
+| 📸 **DevLens Screenshot** | Capture, annotate & redact screenshots with pixel-level blur | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-screenshot/aileomaoeljpilldakomonkifinokogh) |
+| 🎨 **DevLens Design QA** | Overlay mockups, measure spacing/typography, check WCAG contrast | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-design-qa/knlapnekniahdjpiahhajmpkciegabai) |
+| ♿ **DevLens A11y Auditor** | axe-core accessibility audits drawn on the page, Markdown export | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-a11y-auditor/pdpdppchbobkjffofkaojegfchannjnm) |
+| 🔗 **DevLens URL Params** | Break down, edit & share query strings and hash routes | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-url-params/fjfcmibmebefgibcolebhkgcmjiojkeb) |
+| 🗄️ **DevLens Storage** | Explore/edit localStorage, sessionStorage & cookies, API overrides | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-storage/mnaanbffdnipejkamiohpaembcikmogc) |
+| 🍂 **Decay** | Auto-archives tabs you stopped using into a searchable local archive | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa) [![Site](https://img.shields.io/badge/Site-111827?style=flat-square)](https://decay.aryangarg.com/) |
 
-You Can See All My Projects As They All Are Mentioned In My Repositories In GitHub And Can See My Pined Repos Down The README File.
+<sub>🛠️ Coming soon: <b>DevLens Encoders</b> · <b>DevLens JSON &amp; Data</b> · <b>DevLens Timestamp</b> — all local-first, no site access required. Full list at <a href="https://www.aryangarg.com/extensions">aryangarg.com/extensions</a>.</sub>
 
+---
 
-<h2 align="center">:card_file_box: Blogs</h2>
+## 🛠️ Tech stack
 
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,tailwind,redux,vite&perline=9" alt="Frontend" />
+  </a>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis,docker,aws,gcp,vercel&perline=9" alt="Backend & Cloud" />
+  </a>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,figma,vscode&perline=9" alt="Tools" />
+  </a>
+</p>
 
-I Have Written Blogs And Technical Stories On Medium. You Can Have Look At Them And The Links Are Mentioned Down :
+<p align="center">
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Radix%20UI-161618?style=flat-square&logo=radixui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" />
+</p>
 
+---
 
-- Blog On : [Perfect Blend Of CSS And JAVASCRIPT In Front End Web Development World](https://gargaryan82000.medium.com/perfect-combination-of-css-and-javascript-in-front-end-web-development-aa5e33a4886c)
+## 📊 GitHub analytics
 
-![](https://img.shields.io/badge/Visitors-190+-informational?style=flat&logo=&logoColor=white&color=informational)
-![](https://img.shields.io/badge/Likes-150+-informational?style=flat&logo=&logoColor=white&color=brightgreen)
-![](https://img.shields.io/badge/Followers-9-informational?style=flat&logo=&logoColor=white&color=important)
+<!-- All cards below are generated by GitHub Actions inside this repo and refreshed daily —
+     no reliance on rate-limited public instances. See .github/workflows/. -->
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <img src="./profile/stats-light.svg" alt="GitHub stats" height="180" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img src="./profile/top-langs-light.svg" alt="Top languages" height="180" />
+  </picture>
+</p>
 
-- Blog On : [What Is React JS? Understanding React From Basics.](https://gargaryan82000.medium.com/what-is-react-js-understanding-react-from-basics-940df800ff68)
+<p align="center">
+  <img src="./profile/metrics.isocalendar.svg" alt="Contribution calendar (isometric, full year)" />
+  <img src="./profile/metrics.languages.svg" alt="Languages breakdown" />
+</p>
 
-![](https://img.shields.io/badge/Visitors-70+-informational?style=flat&logo=&logoColor=white&color=informational)
-![](https://img.shields.io/badge/Likes-10+-informational?style=flat&logo=&logoColor=white&color=brightgreen)
-![](https://img.shields.io/badge/Followers-9-informational?style=flat&logo=&logoColor=white&color=important)
- 
- 
- - Blog On : [GIT, A life-changing tool…](https://gargaryan82000.medium.com/git-a-life-changing-tool-a8846b5a360c)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/code08-ind/code08-ind/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/code08-ind/code08-ind/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
 
-![](https://img.shields.io/badge/Visitors-40+-informational?style=flat&logo=&logoColor=white&color=informational)
-![](https://img.shields.io/badge/Likes-10+-informational?style=flat&logo=&logoColor=white&color=brightgreen)
-![](https://img.shields.io/badge/Followers-9-informational?style=flat&logo=&logoColor=white&color=important)
- 
+---
 
-- Blog On : [What Is Template Engine? Difference Between Handlebars And EJS Templating In Node JS](https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7)
+## ✍️ Latest blog posts
 
-![](https://img.shields.io/badge/Visitors-40+-informational?style=flat&logo=&logoColor=white&color=informational)
-![](https://img.shields.io/badge/Likes-10+-informational?style=flat&logo=&logoColor=white&color=brightgreen)
-![](https://img.shields.io/badge/Followers-9-informational?style=flat&logo=&logoColor=white&color=important)
+<!-- Auto-updated daily from Medium by .github/workflows/blog-posts.yml -->
+<!-- BLOG-POST-LIST:START -->
+- [Node.js in 2025: Modern Practices You Should Be Using](https://gargaryan82000.medium.com/)
+- [10 CSS Hacks Every Frontend Developer Should Know in 2025](https://gargaryan82000.medium.com/)
+- [The Interface Is Alive: How AI Is Quietly Rewriting the Rules of UI Design](https://gargaryan82000.medium.com/)
+<!-- BLOG-POST-LIST:END -->
 
-- Blog On : [The Best Visual Studio Code Extensions for Front End Developers](https://code08-ind.github.io/Blog_2/)
+➡️ [More on Medium](https://gargaryan82000.medium.com/)
 
-![](https://img.shields.io/badge/Visitors-40+-informational?style=flat&logo=&logoColor=white&color=informational)
-![](https://img.shields.io/badge/Likes-10+-informational?style=flat&logo=&logoColor=white&color=brightgreen)
-![](https://img.shields.io/badge/Followers-9-informational?style=flat&logo=&logoColor=white&color=important)
- 
- - Blog On : [How To Deploy Web Application On Gatsby?](https://medium.com/@gargaryan82000/how-to-deploy-web-application-on-gatsby-857e0023b1e9)
+---
 
-![](https://img.shields.io/badge/Visitors-4-informational?style=flat&logo=&logoColor=white&color=informational)
-![](https://img.shields.io/badge/Likes-1-informational?style=flat&logo=&logoColor=white&color=brightgreen)
-![](https://img.shields.io/badge/Followers-9-informational?style=flat&logo=&logoColor=white&color=important)
+## 🤝 Let's build something
 
+I'm always up for conversations about **frontend architecture, indie SaaS, Chrome extensions, and AI-powered UX**.
+Reach me at **[workwitharyangarg@gmail.com](mailto:workwitharyangarg@gmail.com)** or grab my [résumé](https://www.aryangarg.com/resume).
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/aryangarg"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:3b82f6,100:0f172a&height=110&section=footer" width="100%" alt="footer" />
+</p>
