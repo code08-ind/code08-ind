@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://aryangarg.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer+%40+Deloitte+Consulting+USI;Indie+SaaS+builder+%E2%80%94+Feedforward+%C2%B7+TableSense+%C2%B7+GatherGo;Maker+of+the+DevLens+Chrome+extension+suite;Writing+about+React%2C+Node.js+%26+AI+on+Medium" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer+%40+Deloitte+Consulting+USI;Indie+SaaS+builder+%E2%80%94+Feedforward+%C2%B7+TableSense+%C2%B7+GatherGo;Desktop+apps+%E2%80%94+DevDock+%26+Decay;Maker+of+the+DevLens+Chrome+extension+suite;Writing+about+React%2C+Node.js+%26+AI+on+Medium" alt="Typing intro" />
   </a>
 </p>
 
@@ -39,12 +39,14 @@ const aryan = {
 ```
 
 - 🏢 At **Deloitte**, I own frontend modules for enterprise apps, contribute to a shared component library, build Node/Express APIs, and prototype **GenAI features** (LLM search, summarization, agentic workflows) with OpenAI & Anthropic APIs.
-- 🚀 Outside work, I build and ship **my own products**: three SaaS platforms and a growing suite of Chrome extensions.
+- 🚀 Outside work, I build and ship **my own products**: three SaaS platforms, two desktop apps (DevDock, Decay), ResumeFit, and a growing suite of Chrome extensions.
 - 🌱 Previously: Gold Microsoft Learn Student Ambassador · Hack Club NITJ Lead · GDSC NITJ · Postman Student Leader.
 
 ---
 
 ## 🚀 Products I've built
+
+### ☁️ SaaS platforms
 
 <table>
   <tr>
@@ -96,6 +98,68 @@ const aryan = {
   </tr>
 </table>
 
+### 🖥️ Desktop apps & tools
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>⚓ <a href="https://devdock.aryangarg.com">DevDock</a></h3>
+      <p>Your <b>dev day in the menu bar</b>: local repos, PRs, builds, Jira tickets and a terminal in one place.</p>
+      <ul>
+        <li>Unified PRs across GitHub, GitLab & Bitbucket</li>
+        <li>Jenkins / Actions / GitLab build status &amp; logs</li>
+        <li>“Start work” → branch + ticket brief for your coding agent</li>
+        <li>Optional AI PR summaries (bring your own key)</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-111827?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/Open%20source-MIT-22C55E?style=flat-square" />
+        <img src="https://img.shields.io/badge/Free-no%20account-3B82F6?style=flat-square" />
+      </p>
+      <p><a href="https://devdock.aryangarg.com/downloads">Download</a> · <a href="https://github.com/code08-ind/devdock">Source</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🍂 <a href="https://decay.aryangarg.com">Decay</a></h3>
+      <p>Quietly <b>archives tabs and app windows</b> you've stopped using; bring any back with one shortcut.</p>
+      <ul>
+        <li>Active-time aging: idle time &amp; calls don't count</li>
+        <li>Shadow mode, Undo on every sweep, protected tabs</li>
+        <li>Works with Chrome, Edge, Brave &amp; Firefox</li>
+        <li>Encrypted local storage, no analytics, no account</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-111827?style=flat-square&logo=apple&logoColor=white" />
+        <img src="https://img.shields.io/badge/Free%20%2B%20Pro-%2424%20one--time-F59E0B?style=flat-square" />
+      </p>
+      <p><a href="https://decay.aryangarg.com/download?os=auto">Download</a> · <a href="https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa">Browser extension</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📄 <a href="https://resumefit.aryangarg.com">ResumeFit</a></h3>
+      <p>Match your <b>resume against a job description</b> before you hit apply.</p>
+      <ul>
+        <li>Keyword gap analysis vs the JD</li>
+        <li>ATS-friendliness checks</li>
+        <li>Rewrite suggestions</li>
+        <li>Runs fully in your browser: nothing is uploaded</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Web%20app-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" />
+        <img src="https://img.shields.io/badge/Privacy-local--only-22C55E?style=flat-square" />
+      </p>
+      <p><a href="https://resumefit.aryangarg.com">Try it</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/code08-ind/devdock">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/pin-devdock-dark.svg" />
+      <img src="./profile/pin-devdock-light.svg" alt="DevDock repository" />
+    </picture>
+  </a>
+</p>
+
 ### 🧩 Chrome extensions — the DevLens suite & more
 
 | Extension | What it does | Get it |
@@ -106,7 +170,7 @@ const aryan = {
 | ♿ **DevLens A11y Auditor** | axe-core accessibility audits drawn on the page, Markdown export | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-a11y-auditor/pdpdppchbobkjffofkaojegfchannjnm) |
 | 🔗 **DevLens URL Params** | Break down, edit & share query strings and hash routes | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-url-params/fjfcmibmebefgibcolebhkgcmjiojkeb) |
 | 🗄️ **DevLens Storage** | Explore/edit localStorage, sessionStorage & cookies, API overrides | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-storage/mnaanbffdnipejkamiohpaembcikmogc) |
-| 🍂 **Decay** | Auto-archives tabs you stopped using into a searchable local archive | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa) [![Site](https://img.shields.io/badge/Site-111827?style=flat-square)](https://decay.aryangarg.com/) |
+| 🍂 **Decay** | Browser companion to the Decay desktop app: archives stale tabs into a searchable local archive | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa) [![Site](https://img.shields.io/badge/Site-111827?style=flat-square)](https://decay.aryangarg.com/) |
 
 <sub>🛠️ Coming soon: <b>DevLens Encoders</b> · <b>DevLens JSON &amp; Data</b> · <b>DevLens Timestamp</b> — all local-first, no site access required. Full list at <a href="https://www.aryangarg.com/extensions">aryangarg.com/extensions</a>.</sub>
 
