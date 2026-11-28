@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://aryangarg.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer+%40+Deloitte+Consulting+USI;Indie+SaaS+builder+%E2%80%94+Feedforward+%C2%B7+TableSense+%C2%B7+GatherGo;Desktop+apps+%E2%80%94+DevDock+%26+Decay;Maker+of+the+DevLens+Chrome+extension+suite;Writing+about+React%2C+Node.js+%26+AI+on+Medium" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer+%40+Deloitte+Consulting+USI;SaaS%3A+Feedforward+%C2%B7+TableSense+%C2%B7+GatherGo;Desktop+apps+%E2%80%94+DevDock+%26+Decay;Maker+of+the+DevLens+Chrome+extension+suite;Writing+about+React%2C+Node.js+%26+AI+on+Medium" alt="Typing intro" />
   </a>
 </p>
 
