@@ -228,7 +228,6 @@ const aryan = {
 
 <p align="center">
   <img src="./profile/metrics.isocalendar.svg" alt="Contribution calendar (isometric, full year)" />
-  <img src="./profile/metrics.languages.svg" alt="Languages breakdown" />
 </p>
 
 <p align="center">
