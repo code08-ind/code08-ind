@@ -28,7 +28,7 @@
 ```ts
 const aryan = {
   role:      "Software Engineer 1 — Full-Stack (frontend-heavy) @ Deloitte Consulting USI",
-  location:  "Patiala, Punjab, India 🇮🇳",
+  location:  "Gurugram, Haryana, India 🇮🇳",
   education: "B.Tech IT — Dr. B.R. Ambedkar NIT Jalandhar (2019–2023)",
   strongest: ["React", "Next.js", "TypeScript", "Design systems", "Web performance"],
   backend:   ["Node.js", "Express", "PostgreSQL", "MongoDB", "Redis", "real-time APIs"],
