@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Aryan Garg&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 108, Total Commits  : 1681, Total PRs: 224, Total PRs Merged: 108, Total PRs Reviewed: 0, Total Issues: 15, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 108, Total Commits  : 1689, Total PRs: 232, Total PRs Merged: 116, Total PRs Reviewed: 0, Total Issues: 15, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.13878443569855;
+        stroke-dashoffset: 81.77098218875754;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >224</text>
+      >232</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >108</text>
+      >116</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
