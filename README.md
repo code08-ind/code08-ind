@@ -56,13 +56,14 @@ const aryan = {
       <ul>
         <li>Sub-30 KB Preact widget in a closed Shadow DOM</li>
         <li>Live dashboard over SSE · BullMQ AI pipelines</li>
-        <li>Anomaly detection · Stripe usage billing</li>
+        <li>Two-stage anomaly alerts · Paddle usage billing</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/-Preact-673AB8?style=flat-square&logo=preact&logoColor=white" />
         <img src="https://img.shields.io/badge/-React%2019-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/-Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/-Groq-F55036?style=flat-square" />
+        <img src="https://img.shields.io/badge/-Paddle-3ECF8E?style=flat-square" />
       </p>
     </td>
     <td width="33%" valign="top">
@@ -71,7 +72,8 @@ const aryan = {
       <ul>
         <li>Konva canvas editor for table layouts</li>
         <li>Real-time multi-device sync via Socket.IO</li>
-        <li>Offline-first PWA · Web Push · turn-time analytics</li>
+        <li>Offline-first PWA · Web Push · public booking &amp; waitlist</li>
+        <li>AI wait-time predictions · Paddle billing</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/-Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
@@ -82,16 +84,17 @@ const aryan = {
     </td>
     <td width="33%" valign="top">
       <h3>🎟️ <a href="https://www.gather-go.org">GatherGo</a></h3>
-      <p>Multi-vendor <b>event ticketing</b> platform for independent organizers.</p>
+      <p><b>AI SaaS for event hosts</b>: describe an event and it plans, invites and checks guests in.</p>
       <ul>
-        <li>Stripe checkout with per-tier Redis locks (no overselling)</li>
-        <li>Signed JWT QR tickets + check-in PWA</li>
-        <li>Plan-gated AI insights · live analytics</li>
+        <li>AI planner · shareable page · race-proof RSVPs &amp; waitlist</li>
+        <li>Signed QR passes + double-scan-proof check-in PWA</li>
+        <li>AI invites, reminders &amp; guest concierge chatbot</li>
+        <li>Paddle subscriptions &amp; AI credit packs</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/-Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
-        <img src="https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+        <img src="https://img.shields.io/badge/-Paddle-3ECF8E?style=flat-square" />
         <img src="https://img.shields.io/badge/-Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" />
       </p>
     </td>
@@ -162,7 +165,7 @@ const aryan = {
 | ♿ **DevLens A11y Auditor** | axe-core accessibility audits drawn on the page, Markdown export | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-a11y-auditor/pdpdppchbobkjffofkaojegfchannjnm) |
 | 🔗 **DevLens URL Params** | Break down, edit & share query strings and hash routes | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-url-params/fjfcmibmebefgibcolebhkgcmjiojkeb) |
 | 🗄️ **DevLens Storage** | Explore/edit localStorage, sessionStorage & cookies, API overrides | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-storage/mnaanbffdnipejkamiohpaembcikmogc) |
-| 🍂 **Decay** | Browser companion to the Decay desktop app: archives stale tabs into a searchable local archive | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa) [![Site](https://img.shields.io/badge/Site-111827?style=flat-square)](https://decay.aryangarg.com/) |
+| 🍂 **Decay** | Browser companion to the Decay desktop app: archives stale tabs into a searchable local archive | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa) [![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/decay-tabs/) [![Edge](https://img.shields.io/badge/Edge-0078D7?style=flat-square&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/eeaegefjfdjnianmndialmkjdeffgoac) [![Site](https://img.shields.io/badge/Site-111827?style=flat-square)](https://decay.aryangarg.com/) |
 
 <sub>🛠️ Coming soon: <b>DevLens Encoders</b> · <b>DevLens JSON &amp; Data</b> · <b>DevLens Timestamp</b> — all local-first, no site access required. Full list at <a href="https://www.aryangarg.com/extensions">aryangarg.com/extensions</a>.</sub>
 
@@ -192,7 +195,7 @@ const aryan = {
   <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
   <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+  <img src="https://img.shields.io/badge/Paddle-3ECF8E?style=flat-square" />
   <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
