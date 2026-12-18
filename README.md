@@ -237,11 +237,11 @@ const aryan = {
 
 <!-- Auto-updated daily from Medium by .github/workflows/blog-posts.yml -->
 <!-- BLOG-POST-LIST:START -->
+- [Node.js 27 and the 2027 shift: Temporal by default, V8 15.6 tricks, and the end of odd releases](https://javascript.plainenglish.io/node-js-27-and-the-2027-shift-temporal-by-default-v8-15-6-tricks-and-the-end-of-odd-releases-042b1c4e0784?source=rss-7b1da0853096------2)
 - [GPT-6.3 Astra is here, and vibe coding is consolidating fast](https://gargaryan82000.medium.com/gpt-6-3-astra-is-here-and-vibe-coding-is-consolidating-fast-f78c90e0c6d2?source=rss-7b1da0853096------2)
 - [When two Next.js caches collide, and one tenant sees another’s data](https://javascript.plainenglish.io/when-two-next-js-caches-collide-and-one-tenant-sees-anothers-data-c58bae2ce7c7?source=rss-7b1da0853096------2)
 - [TypeScript finally stopped making me wait](https://gargaryan82000.medium.com/typescript-finally-stopped-making-me-wait-72ef510c4d2e?source=rss-7b1da0853096------2)
 - [The Package You Trusted Just Became the Attack: How the TanStack Supply Chain Hack Should Change…](https://gargaryan82000.medium.com/the-package-you-trusted-just-became-the-attack-how-the-tanstack-supply-chain-hack-should-change-d6b34e06c6b4?source=rss-7b1da0853096------2)
-- [Vercel Just Built a Programming Language — And It’s Designed for AI Agents, Not Humans](https://gargaryan82000.medium.com/vercel-just-built-a-programming-language-and-its-designed-for-ai-agents-not-humans-f155fe10dc9f?source=rss-7b1da0853096------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More on Medium](https://gargaryan82000.medium.com/)
