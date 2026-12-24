@@ -122,7 +122,7 @@ const aryan = {
       <p><a href="https://devdock.aryangarg.com/downloads">Download</a> · <a href="https://github.com/code08-ind/devdock">Source</a></p>
     </td>
     <td width="33%" valign="top">
-      <h3>🍂 <a href="https://decay.aryangarg.com">Decay</a></h3>
+      <h3>🍂 <a href="https://decaytabs.com">Decay</a></h3>
       <p>Quietly <b>archives tabs and app windows</b> you've stopped using; bring any back with one shortcut.</p>
       <ul>
         <li>Active-time aging: idle time &amp; calls don't count</li>
@@ -132,9 +132,9 @@ const aryan = {
       </ul>
       <p>
         <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-111827?style=flat-square&logo=apple&logoColor=white" />
-        <img src="https://img.shields.io/badge/Free%20%2B%20Pro-%2424%20one--time-F59E0B?style=flat-square" />
+        <img src="https://img.shields.io/badge/Free%20%2B%20Pro-%2430%20one--time-F59E0B?style=flat-square" />
       </p>
-      <p><a href="https://decay.aryangarg.com/download?os=auto">Download</a> · <a href="https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa">Browser extension</a></p>
+      <p><a href="https://decaytabs.com/download?os=auto">Download</a> · <a href="https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa">Browser extension</a></p>
     </td>
     <td width="33%" valign="top">
       <h3>📄 <a href="https://resumefit.aryangarg.com">ResumeFit</a></h3>
@@ -165,7 +165,7 @@ const aryan = {
 | ♿ **DevLens A11y Auditor** | axe-core accessibility audits drawn on the page, Markdown export | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-a11y-auditor/pdpdppchbobkjffofkaojegfchannjnm) |
 | 🔗 **DevLens URL Params** | Break down, edit & share query strings and hash routes | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-url-params/fjfcmibmebefgibcolebhkgcmjiojkeb) |
 | 🗄️ **DevLens Storage** | Explore/edit localStorage, sessionStorage & cookies, API overrides | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devlens-storage/mnaanbffdnipejkamiohpaembcikmogc) |
-| 🍂 **Decay** | Browser companion to the Decay desktop app: archives stale tabs into a searchable local archive | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa) [![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/decay-tabs/) [![Edge](https://img.shields.io/badge/Edge-0078D7?style=flat-square&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/eeaegefjfdjnianmndialmkjdeffgoac) [![Site](https://img.shields.io/badge/Site-111827?style=flat-square)](https://decay.aryangarg.com/) |
+| 🍂 **Decay** | Browser companion to the Decay desktop app: archives stale tabs into a searchable local archive | [![Chrome](https://img.shields.io/badge/Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/decay/jidljehgkacgjoefbancbihmdkkpcaaa) [![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/decay-tabs/) [![Edge](https://img.shields.io/badge/Edge-0078D7?style=flat-square&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/eeaegefjfdjnianmndialmkjdeffgoac) [![Site](https://img.shields.io/badge/Site-111827?style=flat-square)](https://decaytabs.com/) |
 
 <sub>🛠️ Coming soon: <b>DevLens Encoders</b> · <b>DevLens JSON &amp; Data</b> · <b>DevLens Timestamp</b> — all local-first, no site access required. Full list at <a href="https://www.aryangarg.com/extensions">aryangarg.com/extensions</a>.</sub>
 
