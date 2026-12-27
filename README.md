@@ -237,11 +237,11 @@ const aryan = {
 
 <!-- Auto-updated daily from Medium by .github/workflows/blog-posts.yml -->
 <!-- BLOG-POST-LIST:START -->
+- [AI-native back-office fintech is booming, and half of it is about to commoditize](https://gargaryan82000.medium.com/ai-native-back-office-fintech-is-booming-and-half-of-it-is-about-to-commoditize-49e7b6c0ab54?source=rss-7b1da0853096------2)
 - [Databricks Unity Ontology and the 29.5x question: why AI agents still disagree on basic math](https://gargaryan82000.medium.com/databricks-unity-ontology-and-the-29-5x-question-why-ai-agents-still-disagree-on-basic-math-3f0794a28518?source=rss-7b1da0853096------2)
 - [React JS trends for 2027: faster UIs, stricter boundaries, and fewer excuses](https://medium.com/front-end-world/react-js-trends-for-2027-faster-uis-stricter-boundaries-and-fewer-excuses-074ebac200a1?source=rss-7b1da0853096------2)
 - [Node.js 27 and the 2027 shift: Temporal by default, V8 15.6 tricks, and the end of odd releases](https://javascript.plainenglish.io/node-js-27-and-the-2027-shift-temporal-by-default-v8-15-6-tricks-and-the-end-of-odd-releases-042b1c4e0784?source=rss-7b1da0853096------2)
 - [GPT-6.3 Astra is here, and vibe coding is consolidating fast](https://gargaryan82000.medium.com/gpt-6-3-astra-is-here-and-vibe-coding-is-consolidating-fast-f78c90e0c6d2?source=rss-7b1da0853096------2)
-- [When two Next.js caches collide, and one tenant sees another’s data](https://javascript.plainenglish.io/when-two-next-js-caches-collide-and-one-tenant-sees-anothers-data-c58bae2ce7c7?source=rss-7b1da0853096------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More on Medium](https://gargaryan82000.medium.com/)
